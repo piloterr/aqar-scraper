@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://sa.aqar.fm/",
+  "query": "https://sa.aqar.fm/\u0634\u0642\u0642-\u0644\u0644\u0628\u064a\u0639",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/aqar/search?${params}`, {

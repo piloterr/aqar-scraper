@@ -14,7 +14,7 @@ public class SearchExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://sa.aqar.fm/");
+        String query = "query=" + enc("https://sa.aqar.fm/\u0634\u0642\u0642-\u0644\u0644\u0628\u064a\u0639");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/aqar/search?" + query))
